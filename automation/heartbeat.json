@@ -1,0 +1,20 @@
+{
+  "service": "mist-core",
+  "timestamp": "2024-10-27T10:30:00Z",
+  "status": "healthy",
+  "version": "1.2.3",
+  "uptime_seconds": 3600,
+  "environment": "production",
+  "metrics": {
+    "cpu_usage": 0.15,
+    "memory_usage": 0.6,
+    "active_requests": 12,
+    "errors_per_minute": 0.01
+  },
+  "dependencies": {
+    "database": "online",
+    "message_queue": "connected",
+    "cache": "operational"
+  },
+  "alerts": []
+}
